@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Aurea Bank",
+    "slug": "aurea-bank",
+    "scheme": "aureabank",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/aurea-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/aurea-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#78205F"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Aurea Bank to take account photos and scan payment QR codes.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Aurea Bank to confirm banking operations using Face ID."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aureabank.prototype"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/aurea-icon.png",
+        "backgroundColor": "#78205F"
+      },
+      "package": "com.aureabank.prototype"
+    },
+    "web": {
+      "favicon": "./assets/aurea-icon.png"
+    }
+  }
+}
